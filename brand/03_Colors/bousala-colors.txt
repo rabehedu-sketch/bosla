@@ -1,0 +1,16 @@
+كحلي الثقة (Navy Trust) — Primary
+  HEX #133A5C | RGB 19, 58, 92 | CMYK~ 79, 37, 0, 64
+
+برتقالي العطاء (Giving Orange) — Accent
+  HEX #D46A3A | RGB 212, 106, 58 | CMYK~ 0, 50, 73, 17
+
+رمادي حجري (Stone Grey) — Support
+  HEX #D8D4CC | RGB 216, 212, 204 | CMYK~ 0, 2, 6, 15
+
+عاجي (Ivory) — Backgrounds
+  HEX #F4F1EA | RGB 244, 241, 234 | CMYK~ 0, 1, 4, 4
+
+كحلي داكن (Dark Navy Text) — Text
+  HEX #0E2A44 | RGB 14, 42, 68 | CMYK~ 79, 38, 0, 73
+
+ملاحظة: قيم CMYK تقريبية محوّلة رقميًا؛ اعتمدوا قيم المطبعة بعد البروفة.

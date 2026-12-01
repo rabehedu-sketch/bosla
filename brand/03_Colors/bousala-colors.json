@@ -1,0 +1,87 @@
+[
+  {
+    "en": "Navy Trust",
+    "ar": "كحلي الثقة",
+    "role": "Primary",
+    "hex": "#133A5C",
+    "rgb": [
+      19,
+      58,
+      92
+    ],
+    "cmyk_approx": [
+      79,
+      37,
+      0,
+      64
+    ]
+  },
+  {
+    "en": "Giving Orange",
+    "ar": "برتقالي العطاء",
+    "role": "Accent",
+    "hex": "#D46A3A",
+    "rgb": [
+      212,
+      106,
+      58
+    ],
+    "cmyk_approx": [
+      0,
+      50,
+      73,
+      17
+    ]
+  },
+  {
+    "en": "Stone Grey",
+    "ar": "رمادي حجري",
+    "role": "Support",
+    "hex": "#D8D4CC",
+    "rgb": [
+      216,
+      212,
+      204
+    ],
+    "cmyk_approx": [
+      0,
+      2,
+      6,
+      15
+    ]
+  },
+  {
+    "en": "Ivory",
+    "ar": "عاجي",
+    "role": "Backgrounds",
+    "hex": "#F4F1EA",
+    "rgb": [
+      244,
+      241,
+      234
+    ],
+    "cmyk_approx": [
+      0,
+      1,
+      4,
+      4
+    ]
+  },
+  {
+    "en": "Dark Navy Text",
+    "ar": "كحلي داكن",
+    "role": "Text",
+    "hex": "#0E2A44",
+    "rgb": [
+      14,
+      42,
+      68
+    ],
+    "cmyk_approx": [
+      79,
+      38,
+      0,
+      73
+    ]
+  }
+]

@@ -1,5 +1,5 @@
 // Bosla service worker: network first for pages and data, cached copy when offline.
-const CACHE = "bosla-v1";
+const CACHE = "bosla-v2";
 const SHELL = ["/", "/config.js", "/manifest.webmanifest", "/icon-192.png", "/icon-512.png",
   "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).catch(() => {})); self.skipWaiting(); });
