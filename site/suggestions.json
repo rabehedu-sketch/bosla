@@ -358,5 +358,132 @@
     "fields": [],
     "source": "بحث الويب",
     "at": 1797080099759
+  },
+  {
+    "id": "afp-icon-2027",
+    "name": "المؤتمر الدولي لجمع التبرعات AFP ICON 2027",
+    "name_en": "AFP ICON 2027",
+    "provider": "رابطة مهنيي جمع التبرعات (AFP)",
+    "url": "https://afpglobal.org/afp-icon",
+    "desc": "أكبر مؤتمر عالمي لمتخصصي جمع التبرعات وتنمية الموارد، يضم جلسات وورشًا متعمقة وفرص تواصل مع قادة العمل الخيري حول العالم.",
+    "type": "event",
+    "status": "current",
+    "start": "2027-04-11",
+    "end": "2027-04-13",
+    "place": "بالتيمور، الولايات المتحدة",
+    "region": "global",
+    "lng": "english",
+    "cost": "paid",
+    "mode": "onsite",
+    "fields": [
+      "f_fund"
+    ],
+    "source": "موقع AFP",
+    "at": 1797130318652
+  },
+  {
+    "id": "independent-sector-national-summit-2027",
+    "name": "القمة الوطنية للقطاع المستقل 2027",
+    "name_en": "Independent Sector's National Summit 2027",
+    "provider": "Independent Sector",
+    "url": "https://summit.independentsector.org/",
+    "desc": "ملتقى سنوي يجمع قادة المنظمات غير الربحية والعمل الخيري والعطاء المؤسسي لبحث قضايا الحوكمة والاستدامة المالية وتمكين الكوادر.",
+    "type": "event",
+    "status": "current",
+    "start": "2027-10-12",
+    "end": "2027-10-15",
+    "place": "واشنطن العاصمة، الولايات المتحدة",
+    "region": "global",
+    "lng": "english",
+    "cost": "check",
+    "mode": "check",
+    "fields": [
+      "f_lead",
+      "f_gov"
+    ],
+    "source": "بحث الويب",
+    "at": 1797130318652
+  },
+  {
+    "id": "governance-academy-npo-governance",
+    "name": "حوكمة القطاع غير الربحي",
+    "name_en": "Nonprofit Sector Governance",
+    "provider": "أكاديمية الحوكمة",
+    "url": "https://governanceacademy.sa/ar/TrainingProgram/Details/11",
+    "desc": "برنامج تدريبي معتمد من المؤسسة العامة للتدريب التقني والمهني (8 ساعات) يتناول معايير الحوكمة والامتثال والشفافية والإفصاح وتطبيقها في الجمعيات.",
+    "type": "course",
+    "status": "current",
+    "start": "2026-12-15",
+    "end": "2026-12-16",
+    "region": "local",
+    "lng": "arabic",
+    "cost": "paid",
+    "mode": "online",
+    "fields": [
+      "f_gov"
+    ],
+    "source": "بحث الويب",
+    "at": 1797130318652
+  },
+  {
+    "id": "svu-masters-ngo-management",
+    "name": "ماجستير التأهيل والتخصص في إدارة المنظمات غير الحكومية",
+    "name_en": "Master in NGO Management (MNGO)",
+    "provider": "الجامعة الافتراضية السورية",
+    "url": "https://svuonline.org/ar/program/mngo",
+    "desc": "برنامج ماجستير باللغة العربية في إدارة المنظمات غير الحكومية، يغطي الحوكمة والإدارة المالية والتشريعات والموارد البشرية والتطوع، ويُختم بمشروع تخرج.",
+    "type": "masters",
+    "status": "existing",
+    "start": "",
+    "region": "global",
+    "lng": "arabic",
+    "cost": "check",
+    "mode": "check",
+    "fields": [
+      "f_gov",
+      "f_vol"
+    ],
+    "source": "بحث الويب",
+    "at": 1797130318652
+  },
+  {
+    "id": "uw-grant-writing-nonprofit-finance-certificate",
+    "name": "شهادة كتابة المنح وإدارتها والتمويل غير الربحي",
+    "name_en": "Certificate in Grant Writing, Management & Nonprofit Finance",
+    "provider": "جامعة واشنطن (التعليم المهني المستمر)",
+    "url": "https://www.pce.uw.edu/certificates/grant-writing-management-nonprofit-finance",
+    "desc": "شهادة مهنية عن بُعد من ثلاثة مسارات: كتابة المنح، وإدارة المنح، والموازنات والتمويل في المنظمات غير الربحية، تغطي دورة التمويل كاملة.",
+    "type": "certificate",
+    "status": "current",
+    "start": "2027-01-19",
+    "region": "global",
+    "lng": "english",
+    "cost": "paid",
+    "mode": "online",
+    "fields": [
+      "f_fund"
+    ],
+    "source": "بحث الويب",
+    "at": 1797130318652
+  },
+  {
+    "id": "ualbany-nonprofit-grant-writing",
+    "name": "كتابة المنح للمنظمات غير الربحية (شهادة مصغّرة)",
+    "name_en": "Nonprofit Grant Writing Microcredential",
+    "provider": "جامعة ألباني",
+    "url": "https://www.albany.edu/academics/microcredentials/nonprofit-grant-writing",
+    "desc": "شهادة مصغّرة تفاعلية عن بُعد (15 ساعة على 4 أسابيع) في استكشاف المنح وكتابتها وإدارتها، تُختم بإعداد بيان حالة وشارة رقمية؛ الدفعة القادمة ربيع 2027.",
+    "type": "certificate",
+    "status": "current",
+    "start": "",
+    "region": "global",
+    "lng": "english",
+    "cost": "paid",
+    "mode": "online",
+    "fields": [
+      "f_fund"
+    ],
+    "source": "بحث الويب",
+    "at": 1797130318652
   }
 ]
